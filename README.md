@@ -14,6 +14,15 @@ I design digital products that make complex rules easier to understand and use. 
 - **Conversion optimization (CRO):** identify friction, formulate hypotheses and evaluate results with product and analytics teams.
 - **Engineering collaboration:** align shared rules and exceptions, specify behavior and review the experience that reaches users.
 
+## Interactive design-to-code demos
+
+| Project | What to explore | Source |
+| --- | --- | --- |
+| [Component Atlas](https://jairoalvarezf.github.io/design-systems-playground/) | Three neutral themes, shared design tokens, accessible component states and form validation | [Repository](https://github.com/jairoalvarezf/design-systems-playground) |
+| [Photo Desk](https://jairoalvarezf.github.io/product-flow-lab/) | Marketplace photo feedback, preview before confirmation, recovery and undo | [Repository](https://github.com/jairoalvarezf/product-flow-lab) |
+
+These independent demonstrations use synthetic data and neutral assets. They illustrate product decisions and AI-assisted design-to-code exploration, not proprietary client implementations.
+
 ## Selected work
 
 - **Checkout unification:** aligned common checkout behavior across products while preserving necessary exceptions; the team observed a 17% increase in e-commerce conversion within 30 days after launch.
