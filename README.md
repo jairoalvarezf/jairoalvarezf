@@ -1,16 +1,32 @@
-## Hi there 👋
+# Jairo Alvarez
 
-<!--
-**jairoalvarezf/jairoalvarezf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Product Designer | AI-driven product development & design-to-code**
 
-Here are some ideas to get you started:
+I design digital products that make complex rules easier to understand and use. I have worked in product design since 2019, across e-commerce, marketplaces, travel technology and B2B SaaS. My background in graphic design and Communication and Digital Narratives informs how I connect product strategy, interaction design and implementation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://jairoalvarez.me/) · [LinkedIn](https://www.linkedin.com/in/jairo-alvarez-forero/)
+
+## What I bring to a product team
+
+- **End-to-end product design:** discovery, research synthesis, information architecture, interaction design, prototyping and usability validation.
+- **Design systems and design-to-code:** reusable components, tokens, responsive patterns, accessibility, documented states and implementation criteria.
+- **AI-assisted product development:** research synthesis, exploration, rapid experiments, interactive prototypes, code-assisted implementation and quality checks. I direct design decisions, evaluate AI output and collaborate with engineering.
+- **Conversion optimization (CRO):** identify friction, formulate hypotheses and evaluate results with product and analytics teams.
+- **Engineering collaboration:** align shared rules and exceptions, specify behavior and review the experience that reaches users.
+
+## Selected work
+
+- **Checkout unification:** aligned common checkout behavior across products while preserving necessary exceptions; the team observed a 17% increase in e-commerce conversion within 30 days after launch.
+- **B2B eSIM platform:** designed roles, permissions, bulk assignment, usage and billing workflows as the sole product designer, on a platform serving 3,000+ companies.
+- **Marketplace photo experience:** designed seller guidance, catalog quality workflows and AI-assisted editing with preview, confirmation and recovery.
+- **Aviation experience:** independent responsive product concept exploring consideration before booking, with a design system, prototype and validation plan.
+
+[Explore the case studies](https://jairoalvarez.me/)
+
+## Working with AI and code
+
+Figma, FigJam, AI-assisted development tools (Codex, Claude and Gemini), Git and web fundamentals help me move from design intent to testable product behavior. My focus is on making the right decision, understanding trade-offs, and creating clearer handoffs, rather than replacing specialist engineering expertise.
+
+## Languages
+
+Spanish (native) · English (C1) · German (B1)
