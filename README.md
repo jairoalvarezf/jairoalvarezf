@@ -18,7 +18,7 @@ I design digital products that make complex rules easier to understand and use. 
 
 | Project | What to explore | Source |
 | --- | --- | --- |
-| [Component Atlas](https://jairoalvarezf.github.io/design-systems-playground/) | Three interactive screen reconstructions, measured foundations and accessible component states | [Repository](https://github.com/jairoalvarezf/design-systems-playground) |
+| [Component Atlas](https://jairoalvarez.me/design-system) | Public selection of three product systems, with design decisions and reusable patterns | [Full library · controlled access](https://jairoalvarez.me/design-system/full) |
 | [Photo Desk](https://jairoalvarezf.github.io/product-flow-lab/) | Marketplace photo feedback, preview before confirmation, recovery and undo | [Repository](https://github.com/jairoalvarezf/product-flow-lab) |
 
 These independent demonstrations use Figma-measured geometry, public-safe assets and synthetic data; any intentional content or font substitutions are documented. They illustrate product decisions and AI-assisted design-to-code exploration, not proprietary client implementations.
