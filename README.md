@@ -1,8 +1,8 @@
 # Jairo Alvarez
 
-**Senior Product Designer | AI-driven product development & design-to-code**
+**Senior Product Designer | AI-driven product development, design systems, CRO, design-to-code & engineering collaboration | B2B SaaS, e-commerce & marketplaces**
 
-I design digital products that make complex rules easier to understand and use. I have worked in product design since 2019, across e-commerce, marketplaces, travel technology and B2B SaaS. My background in graphic design and Communication and Digital Narratives informs how I connect product strategy, interaction design and implementation.
+I design digital products that make complex rules easier to understand and use. I have 6+ years of professional product design experience across e-commerce, marketplaces, travel technology and B2B SaaS. I first moved into product design in 2019 and returned in 2021 after a period in visual production. My background in graphic design and Communication and Digital Narratives informs how I connect product strategy, interaction design and implementation.
 
 [Portfolio](https://jairoalvarez.me/) · [LinkedIn](https://www.linkedin.com/in/jairo-alvarez-forero/)
 
@@ -18,10 +18,10 @@ I design digital products that make complex rules easier to understand and use. 
 
 | Project | What to explore | Source |
 | --- | --- | --- |
-| [Component Atlas](https://jairoalvarezf.github.io/design-systems-playground/) | Three neutral themes, shared design tokens, accessible component states and form validation | [Repository](https://github.com/jairoalvarezf/design-systems-playground) |
+| [Component Atlas](https://jairoalvarezf.github.io/design-systems-playground/) | Three interactive screen reconstructions, measured foundations and accessible component states | [Repository](https://github.com/jairoalvarezf/design-systems-playground) |
 | [Photo Desk](https://jairoalvarezf.github.io/product-flow-lab/) | Marketplace photo feedback, preview before confirmation, recovery and undo | [Repository](https://github.com/jairoalvarezf/product-flow-lab) |
 
-These independent demonstrations use synthetic data and neutral assets. They illustrate product decisions and AI-assisted design-to-code exploration, not proprietary client implementations.
+These independent demonstrations use Figma-measured geometry, public-safe assets and synthetic data; any intentional content or font substitutions are documented. They illustrate product decisions and AI-assisted design-to-code exploration, not proprietary client implementations.
 
 ## Selected work
 
@@ -39,3 +39,7 @@ Figma, FigJam, AI-assisted development tools (Codex, Claude and Gemini), Git and
 ## Languages
 
 Spanish (native) · English (C1) · German (B1)
+
+**ES:** Diseñador senior de producto con más de 6 años de experiencia, desarrollo de producto con IA, sistemas de diseño, CRO, design-to-code y colaboración con ingeniería.
+
+**DE:** Senior Product Designer mit mehr als 6 Jahren Erfahrung im Produktdesign, KI-gestützter Produktentwicklung, Designsystemen, CRO, Design-to-Code und Zusammenarbeit mit der Entwicklung.
