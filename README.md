@@ -2,17 +2,19 @@
 
 **Senior Product Designer | AI-driven product development, design systems, CRO, design-to-code & engineering collaboration | B2B SaaS, e-commerce & marketplaces**
 
-I design digital products that make complex rules easier to understand and use. I have 6+ years of professional product design experience across e-commerce, marketplaces, travel technology and B2B SaaS. I first moved into product design in 2019 and returned in 2021 after a period in visual production. My background in graphic design and Communication and Digital Narratives informs how I connect product strategy, interaction design and implementation.
+I turn complex product rules into clear decisions that teams can act on. I connect user needs, business objectives and technical constraints, explore alternatives and help teams prioritize, validate and implement the right solution.
 
-[Portfolio](https://jairoalvarez.me/) · [LinkedIn](https://www.linkedin.com/in/jairo-alvarez-forero/)
+I have 6+ years of professional product design experience across e-commerce, marketplaces, travel technology and B2B SaaS. I first moved into product design in 2019 and returned in 2021 after a period in visual production. My background in graphic design and Communication and Digital Narratives informs how I connect strategy, interaction design and implementation.
+
+[Portfolio](https://jairoalvarez.me/) · [LinkedIn](https://www.linkedin.com/in/jairo-alvarez-forero/) · [Email](mailto:hi@jairoalvarez.me)
 
 ## What I bring to a product team
 
-- **End-to-end product design:** discovery, research synthesis, information architecture, interaction design, prototyping and usability validation.
+- **End-to-end product design:** frame the problem, synthesize research, compare alternatives, prioritize with the team, prototype and validate decisions with users.
 - **Design systems and design-to-code:** reusable components, tokens, responsive patterns, accessibility, documented states and implementation criteria.
 - **AI-assisted product development:** research synthesis, exploration, rapid experiments, interactive prototypes, code-assisted implementation and quality checks. I direct design decisions, evaluate AI output and collaborate with engineering.
 - **Conversion optimization (CRO):** identify friction, formulate hypotheses and evaluate results with product and analytics teams.
-- **Engineering collaboration:** align shared rules and exceptions, specify behavior and review the experience that reaches users.
+- **Engineering collaboration:** align shared rules and exceptions, make technical trade-offs explicit, specify behavior and review the experience that reaches users.
 
 ## Interactive design-to-code demos
 
@@ -25,21 +27,21 @@ These independent demonstrations use Figma-measured geometry, public-safe assets
 
 ## Selected work
 
-- **Checkout unification:** aligned common checkout behavior across products while preserving necessary exceptions; the team observed a 17% increase in e-commerce conversion within 30 days after launch.
-- **B2B eSIM platform:** designed roles, permissions, bulk assignment, usage and billing workflows as the sole product designer, on a platform serving 3,000+ companies.
-- **Marketplace photo experience:** designed seller guidance, catalog quality workflows and AI-assisted editing with preview, confirmation and recovery.
+- **Checkout unification:** mapped 23 divergences into 17 shared rules and 6 necessary exceptions, preserving local requirements while aligning checkout behavior. The team observed a 17% increase in e-commerce conversion in the first 30 days after launch.
+- **B2B eSIM platform:** designed roles, permissions, bulk assignment, usage and billing workflows as the sole product designer, on a platform serving 3,000+ companies across 160+ destinations.
+- **Marketplace photo moderation:** designed seller guidance and clearer feedback, contributing to a 35% improvement in understanding and 78% fewer clarification queries. Later photo quality and editing work focused on preview, confirmation and recovery.
 - **Aviation experience:** independent responsive product concept exploring consideration before booking, with a design system, prototype and validation plan.
 
 [Explore the case studies](https://jairoalvarez.me/)
 
 ## Working with AI and code
 
-Figma, FigJam, AI-assisted development tools (Codex, Claude and Gemini), Git and web fundamentals help me move from design intent to testable product behavior. My focus is on making the right decision, understanding trade-offs, and creating clearer handoffs, rather than replacing specialist engineering expertise.
+Figma, FigJam, AI-assisted development tools (Codex, Claude and Gemini), Git and web fundamentals help me move from design intent to testable product behavior. I use code to explore alternatives, check assumptions, document reusable patterns and make handoffs clearer. I direct the design decisions and work with engineers on implementation and quality checks rather than replacing specialist engineering expertise.
 
 ## Languages
 
 Spanish (native) · English (C1) · German (B1)
 
-**ES:** Diseñador senior de producto con más de 6 años de experiencia, desarrollo de producto con IA, sistemas de diseño, CRO, design-to-code y colaboración con ingeniería.
+**ES:** Senior Product Designer con más de 6 años de experiencia. Conecto las necesidades de los usuarios, los objetivos de negocio y las restricciones técnicas para convertir reglas complejas de producto en decisiones que los equipos puedan llevar a la práctica. Trabajo con alternativas, priorización, validación, sistemas de diseño, CRO, IA y colaboración con ingeniería.
 
-**DE:** Senior Product Designer mit mehr als 6 Jahren Erfahrung im Produktdesign, KI-gestützter Produktentwicklung, Designsystemen, CRO, Design-to-Code und Zusammenarbeit mit der Entwicklung.
+**DE:** Senior Product Designer mit mehr als 6 Jahren Erfahrung. Ich verbinde Nutzerbedürfnisse, Geschäftsziele und technische Anforderungen, um komplexe Produktregeln in umsetzbare Entscheidungen für Teams zu übersetzen. Dabei arbeite ich mit Alternativen, Priorisierung, Validierung, Designsystemen, CRO, KI und Entwicklungsteams.
